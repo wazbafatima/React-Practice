@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: xx-large;
+    font-weight: 900;
+}
+html,
+body{
+    height: 100%;
+    font-weight: 100%;
+}
+
+.card{
+    background-color: pink;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 20px;
+}
+
+.navbar{
+    background-color: lightblue;
+    padding: 20px;
+    margin:20px;
+}
